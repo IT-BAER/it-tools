@@ -148,5 +148,13 @@
     "vitest": "^1.0.0",
     "workbox-window": "^7.0.0",
     "zx": "^8.8.5"
+  },
+  "overrides": {
+    "@typescript-eslint/eslint-plugin": "^7.5.1",
+    "@typescript-eslint/parser": "^7.5.1",
+    "@typescript-eslint/type-utils": "^7.5.1",
+    "@typescript-eslint/typescript-estree": "^7.5.1",
+    "@typescript-eslint/utils": "^7.5.1",
+    "minimatch": "^9.0.7"
   }
 }
